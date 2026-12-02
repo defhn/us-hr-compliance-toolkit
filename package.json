@@ -1,0 +1,18 @@
+{
+  "name": "us-hr-compliance-toolkit",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript calculators and checklists for U.S. HR compliance (EEOC 4/5ths adverse impact rule, 90-day retaliation risk scoring, and discipline track rubrics).",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "keywords": [
+    "hr",
+    "compliance",
+    "eeoc",
+    "adverse-impact",
+    "retaliation",
+    "warn-act",
+    "typescript"
+  ],
+  "homepage": "https://retaliationcheck.com",
+  "license": "MIT"
+}
